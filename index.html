@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar Morando Sozinho</title>
+<meta name="description" content="Projeto pessoal que consulta ofertas de produtos para quem mora sozinho.">
+<style>
+  :root { --parede: #dcebe4; --tinta: #10312b; --verde: #0f5a4d; --piso: #f7fbf9; --tomate: #c93a22; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--parede); color: var(--tinta); line-height: 1.55;
+         font: 1.0625rem/1.55 "Avenir Next", Avenir, "Segoe UI", "Noto Sans", sans-serif; }
+  a { color: var(--verde); }
+  .topo { max-width: 68rem; margin: 0 auto; padding: 3.5rem 1.5rem 3rem; display: grid;
+          grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 3rem; align-items: center; }
+  h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.05; letter-spacing: -.02em; margin: 0 0 1.25rem; text-wrap: balance; }
+  h2 { font-size: 1.375rem; line-height: 1.25; margin: 0 0 .75rem; }
+  p { margin: 0 0 1rem; max-width: 34rem; }
+  svg { width: 100%; height: auto; display: block; }
+  .comodo { font: 600 17px "Avenir Next", Avenir, "Segoe UI", "Noto Sans", sans-serif; fill: var(--tinta); }
+  .detalhes { background: var(--piso); }
+  .detalhes > div { max-width: 68rem; margin: 0 auto; padding: 3rem 1.5rem 4rem; display: grid;
+                    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 2.5rem 3rem; }
+  ol { margin: 0; padding-left: 1.4rem; max-width: 34rem; }
+  li { margin-bottom: .75rem; padding-left: .25rem; }
+  li::marker { font-weight: 700; color: var(--verde); }
+  @media (max-width: 46rem) {
+    .topo, .detalhes > div { grid-template-columns: minmax(0, 1fr); }
+    .topo { padding-top: 2.5rem; gap: 2rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <section class="topo">
+    <div>
+      <h1>Ofertas para montar a casa de quem mora sozinho</h1>
+      <p>O Radar Morando Sozinho é um projeto pessoal, em desenvolvimento. Ele consulta produtos pela API oficial do Mercado Livre e separa os que estão em oferta, cômodo por cômodo.</p>
+      <p>Ainda não há canal aberto ao público.</p>
+    </div>
+    <svg viewBox="0 0 560 420" role="img" aria-label="Planta de um apartamento pequeno, com cozinha, banheiro, quarto e área de serviço">
+      <rect x="10" y="10" width="540" height="400" fill="#f7fbf9"/>
+      <g fill="none" stroke="#0f5a4d" stroke-width="9" stroke-linecap="square">
+        <path d="M300 410H10V10H550V410H372"/>
+        <path d="M230 10V92M230 158V190H10M230 190H262M330 190H550M400 10V60M400 126V190"/>
+      </g>
+      <g fill="none" stroke="#0f5a4d" stroke-width="2">
+        <path d="M300 410V338A72 72 0 0 1 372 410"/>
+        <path d="M230 92H164A66 66 0 0 0 230 158M400 60H466A66 66 0 0 1 400 126"/>
+        <path d="M15 62H150M70 15V62"/><circle cx="96" cy="29" r="8"/><circle cx="124" cy="29" r="8"/>
+        <circle cx="96" cy="49" r="8"/><circle cx="124" cy="49" r="8"/><rect x="26" y="26" width="32" height="24" rx="5"/>
+        <rect x="250" y="24" width="56" height="34" rx="14"/><circle cx="352" cy="42" r="15"/>
+        <rect x="484" y="24" width="50" height="50" rx="4"/><circle cx="509" cy="49" r="16"/>
+        <rect x="26" y="236" width="150" height="120" rx="8"/><rect x="36" y="248" width="36" height="42" rx="6"/>
+        <rect x="36" y="302" width="36" height="42" rx="6"/><path d="M92 236V356"/>
+        <rect x="438" y="262" width="96" height="60" rx="6"/><rect x="418" y="276" width="14" height="32" rx="5"/>
+      </g>
+      <g class="comodo">
+        <text x="26" y="124">Cozinha</text><text x="250" y="124">Banho</text>
+        <text x="424" y="164">Limpeza</text><text x="196" y="302">Cama e mesa</text>
+        <text x="418" y="352">Organização</text>
+      </g>
+      <circle cx="110" cy="39" r="6" fill="#c93a22"/>
+    </svg>
+  </section>
+  <div class="detalhes"><div>
+    <section>
+      <h2>Como funciona</h2>
+      <ol>
+        <li>Consulta os produtos mais vendidos, com preço e avaliação. O acesso é só de leitura.</li>
+        <li>Separa os que têm desconto sobre o preço original informado pela API.</li>
+        <li>Quando estiver pronto, vai publicar as ofertas escolhidas em canais próprios.</li>
+      </ol>
+    </section>
+    <section>
+      <h2>Publicidade e links de afiliado</h2>
+      <p>As ofertas serão identificadas como publicidade e terão link do Programa de Afiliados. O projeto pode receber comissão pelas compras feitas por eles.</p>
+      <p>Este projeto é independente. Ele não pertence ao Mercado Livre nem é mantido por ele.</p>
+    </section>
+    <section>
+      <h2>Seus dados</h2>
+      <p>Esta página não usa cookies nem formulários. O aplicativo acessa só a conta do próprio autor.</p>
+    </section>
+  </div></div>
+</main>
+</body>
+</html>
